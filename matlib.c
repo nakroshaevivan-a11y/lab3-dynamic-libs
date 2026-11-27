@@ -1,10 +1,5 @@
 #include <stdio.h>
 #include <stdlib.h>
-#ifdef _WIN32
-#define EXPORT __declspec(dllexport)
-#else
-#define EXPORT
-#endif
 #define ROWS 5
 #define COLS 6
 static void fill(int b[ROWS][COLS])
@@ -32,7 +27,7 @@ static void replace(int b[ROWS][COLS])
             if (b[i][j] % 3 == 0)
                 b[i][j] = 1;
 }
-EXPORT void run(void)
+void run(void)
 {
     int b[ROWS][COLS];
     fill(b);

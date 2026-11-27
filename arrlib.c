@@ -1,10 +1,5 @@
 #include <stdio.h>
 #include <stdlib.h>
-#ifdef _WIN32
-#define EXPORT __declspec(dllexport)
-#else
-#define EXPORT
-#endif
 #define N 76
 static void fill(int *a, int n)
 {
@@ -29,7 +24,7 @@ static void replace(int *a, int n)
         if (a[i] % 3 == 0)
             a[i] = 1;
 }
-EXPORT void run(void)
+void run(void)
 {
     int a[N];
     fill(a, N);

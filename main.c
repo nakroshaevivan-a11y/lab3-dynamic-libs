@@ -2,13 +2,8 @@
 #include <stdlib.h>
 #include <time.h>
 #include "load.h"
-#ifdef _WIN32
-#define LIB_ARRAY "arrlib.dll"
-#define LIB_MATRIX "matlib.dll"
-#else
 #define LIB_ARRAY "./arrlib.so"
 #define LIB_MATRIX "./matlib.so"
-#endif
 int main(void)
 {
     int choice = 0;
