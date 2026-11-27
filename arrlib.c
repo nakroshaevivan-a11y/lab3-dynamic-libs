@@ -1,10 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#ifdef _WIN32
 #define EXPORT __declspec(dllexport)
-#else
-#define EXPORT
-#endif
 #define N 76
 static void fill(int *a, int n)
 {

@@ -1,10 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#ifdef _WIN32
 #define EXPORT __declspec(dllexport)
-#else
-#define EXPORT
-#endif
 #define ROWS 5
 #define COLS 6
 static void fill(int b[ROWS][COLS])
